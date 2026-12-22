@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+market_metadata.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated output
+model_results/
+*_output/
+svm_risk*/
+!results/svm_risk*/
+*_predictions.csv
+*.pt
+*.npy
+*.html
+*.zip
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+evaluation,selected_weight_profile,weights,C,gamma
+unseen_tickers,drop_coin_vol,"(1, 1, 1, 1, 1, 0)",10.0,0.1
+future_period,drop_coin_vol,"(1, 1, 1, 1, 1, 0)",0.3,scale

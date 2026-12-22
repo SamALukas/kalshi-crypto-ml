@@ -1,0 +1,2 @@
+evaluation,rows,ticker_groups,accuracy,balanced_accuracy,f1,cutoff,selected_weights,selected_C,selected_gamma
+future_period,2860,356,0.536013986013986,0.5317121125227784,0.6082078535577207,2026-11-25 18:23:08+00:00,"(1, 1, 1, 1, 1, 0)",0.3,scale

@@ -1,0 +1,2 @@
+ticker,asset,strike_price,expiration_time,settlement_price,outcome_yes
+REPLACE_WITH_REAL_TICKER,BTC,0,2026-12-18T12:15:00Z,0,0
