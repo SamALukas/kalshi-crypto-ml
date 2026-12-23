@@ -31,7 +31,9 @@ def load_data(db_path):
     if not frames:
         raise ValueError("No supported legacy tables found.")
     d = pd.concat(frames, ignore_index=True)
-    d["timestamp"] = pd.to_datetime(d.timestamp, utc=True, errors="coerce")
+    # The database mixes "...+00:00" and offset-free UTC strings. Without format="ISO8601" pandas locks on
+    # to the first format it sees and silently turns every other row into NaT.
+    d["timestamp"] = pd.to_datetime(d.timestamp, utc=True, errors="coerce", format="ISO8601")
     for c in ["yes_ask", "no_ask", "coin_price"]:
         d[c] = pd.to_numeric(d[c], errors="coerce")
     d = d.dropna(subset=["ticker", "timestamp", "yes_ask", "no_ask", "coin_price"])
